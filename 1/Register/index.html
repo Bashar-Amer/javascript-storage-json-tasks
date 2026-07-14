@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task one</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Register</h2>
+        <form action="../card/index.html">
+            <fieldset>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </fieldset>
+
+            <fieldset>
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"  required>
+            </fieldset>
+
+            <fieldset>
+                <label class="gender-title">Gender</label>
+                <div class="gender-group">
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="male" required>
+                        <span>Male</span>
+                    </label>
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="female">
+                        <span>Female</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <label for="brief-description">Brief Description</label>
+                <textarea id="brief-description" name="description" rows="5" required></textarea>
+            </fieldset>
+
+           
+
+            <fieldset>
+                <label for="major">Major</label>
+                <select id="major" name="major">
+                    <option value="Computer eng">Computer engineering</option>
+                    <option value="Computer science" selected>Computer science</option>
+                    <option value="Software engineering">Software engineering</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="checkboxes">
+                <legend class="title">Programming Languages</legend>
+    
+                <div class="container">
+                    <label class="option">
+                        <input type="checkbox" name="languages" value="javascript">
+                        <span class="custom-checkbox"></span>
+                        <span class="text">JavaScript</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="languages" value="python">
+                        <span class="custom-checkbox"></span>
+                        <span class="text">Python</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="languages" value="css">
+                        <span class="custom-checkbox"></span>
+                        <span class="text">CSS/HTML</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </div>
+    
+</body>
+</html>

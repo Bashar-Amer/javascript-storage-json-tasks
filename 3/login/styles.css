@@ -1,0 +1,27 @@
+
+h1{
+    text-align: center;
+}
+
+form{
+    max-width: 400px;
+    margin-inline: auto;
+    border: 1px solid black;
+}
+
+fieldset{
+    padding: 0;
+    margin: 1rem auto;
+    width: fit-content;
+
+    border: none;
+}
+
+button{
+    display: block;
+
+    margin-inline: auto;
+    margin-bottom: 1rem;
+}
+
+

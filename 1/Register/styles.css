@@ -1,0 +1,162 @@
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 2.5rem;
+}
+
+.form-container {
+    padding: 1.75rem;
+    border-radius: 0.5rem;
+    width: 100%;
+    max-width: 450px;
+}
+
+.form-container h2 {
+    margin-bottom: 1.25rem;
+    color: black;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+fieldset {
+    margin: 0;
+    margin-bottom: 1rem;
+
+    border: none;
+}
+
+fieldset label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: black;
+}
+
+
+fieldset input,
+fieldset select,
+fieldset textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid black;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    color: black;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: blue;
+    border: none;
+    border-radius: 0.25rem;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 0.75rem;
+    cursor: pointer;
+}
+
+
+.gender-title {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: black;
+}
+
+.gender-group {
+    display: flex;
+    gap: 1.25rem;
+    padding: 0.25rem 0;
+}
+
+.gender-option {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: black;
+    user-select: none;
+}
+
+
+.gender-option input[type="radio"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+}
+
+
+
+.checkboxes {
+    border: none;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.checkboxes .title {
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+.checkboxes .option {
+    display: inline-flex;
+    align-items: center;
+    font-size: 1rem;
+    margin-left: 1rem;
+
+    color: black;
+    user-select: none;
+}
+
+.checkboxes .option input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.custom-checkbox {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid lightgray;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+
+.checkboxes .option input:checked ~ .custom-checkbox {
+    background-color: blue; 
+    border-color: blue;
+}
+
+.custom-checkbox::after {
+    content: "";
+    position: absolute;
+    display: none;
+    
+    left: 5px;
+    top: 2px;
+    width: 0.25rem;
+    height: 0.5rem;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.option input:checked ~ .custom-checkbox::after {
+    display: block;
+}

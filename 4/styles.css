@@ -1,0 +1,18 @@
+span.name{
+    background-color: green;
+}
+
+span.email{
+    background-color: red;
+}
+
+span.mobile{
+    background-color: yellow;
+}
+
+td{
+    border: 1px double black;
+}
+
+
+
